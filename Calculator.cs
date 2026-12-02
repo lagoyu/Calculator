@@ -68,7 +68,7 @@ namespace Calculator
         /// <summary>
         /// Set calculator to zero as if just switched on
         /// </summary>
-        private void Zero()
+        public void Zero()
         {
             value = 0M;
             currentState = State.zeroed;
